@@ -2,11 +2,12 @@
 
 
 ## `users`
-|      column     | data type |          details          |
-|:---------------:|:---------:|:-------------------------:|
+|       column      | data type |          details          |
+|:-----------------:|:---------:|:-------------------------:|
 |        `id`       |  integer  |   not null, primary key   |
 |     `username`    |   string  | not null, indexed, unique |
 |      `email`      |   string  | not null, indexed, unique |
+| `profile_picture` |   string  |          not null         |
 | `password_digest` |   string  |          not null         |
 |  `session_token`  |   string  | not null, indexed, unique |
 |    `created_at`   |  datetime |          not null         |
@@ -18,13 +19,15 @@
 ***
 
 ## `videos`
-|    column    | data type |             details            |
-|:------------:|:---------:|:------------------------------:|
-|     `id`     |  integer  |      not null, primary key     |
-|    `title`   |   string  |        not null, indexed       |
-| `creator_id` |  integer  | not null, indexed, foreign key |
-| `created at` |  datetime |            not null            |
-| `updated at` |  datetime |            not null            |
+|    column     | data type |             details            |
+|:-------------:|:---------:|:------------------------------:|
+|     `id`      |  integer  |      not null, primary key     |
+|    `title`    |   string  |        not null, indexed       |
+|  `video_url`  |    text   |            not null            |
+| `description` |    text   |            not null            |
+| `creator_id`  |  integer  | not null, indexed, foreign key |
+| `created at`  |  datetime |            not null            |
+| `updated at`  |  datetime |            not null            |
 * index on `title`
 * `:title, uniqueness: {scope: :creator_id}` in models
 * index on `creator_id`
@@ -52,7 +55,7 @@
 |     column     | data type |             details            |
 |:--------------:|:---------:|:------------------------------:|
 |      `id`      |  integer  |        not null, primary       |
-|    `comment`   |   string  |            not null            |
+|    `comment`   |    text   |            not null            |
 |   `video_id`   |  integer  | not null, indexed, foreign key |
 | `commenter_id` |  integer  | not null, indexed, foreign key |
 |  `created_at`  |  datetime |            not null            |
