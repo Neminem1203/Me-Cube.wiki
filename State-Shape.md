@@ -1,3 +1,6 @@
+# State Shape
+
+```
 {
 	entities: {
 		comments: {
@@ -105,3 +108,4 @@
 		currentUserId: 1 
 	}
 }
+```
