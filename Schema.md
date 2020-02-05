@@ -56,12 +56,16 @@
 |     column     | data type |             details            |
 |:--------------:|:---------:|:------------------------------:|
 |      `id`      |  integer  |        not null, primary       |
-|    `comment`   |    text   |            not null            |
+|    `comment`   |    text   |             not null           |
+|  `response_to` |  integer  |     allow null, foreign key    |
 |   `video_id`   |  integer  | not null, indexed, foreign key |
 | `commenter_id` |  integer  | not null, indexed, foreign key |
 |  `created_at`  |  datetime |            not null            |
 |  `updated_at`  |  datetime |            not null            |
 * index on `video_id`
 * index on `commenter_id`
+* `response_to` refers to `comments`
+   * can be null (indicating it's a comment response to the video)
+   * if not null, the comment is a response to another comment
 * `video_id` references `videos`
 * `commenter_id` references `users`
