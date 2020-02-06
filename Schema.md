@@ -20,15 +20,16 @@
 ***
 
 ## `videos`
-|    column     | data type |             details            |
-|:-------------:|:---------:|:------------------------------:|
-|     `id`      |  integer  |      not null, primary key     |
-|    `title`    |   string  |        not null, indexed       |
-|  `video_url`  |    text   |            not null            |
-| `description` |    text   |            not null            |
-| `creator_id`  |  integer  | not null, indexed, foreign key |
-| `created at`  |  datetime |            not null            |
-| `updated at`  |  datetime |            not null            |
+|       column      | data type |             details            |
+|:-----------------:|:---------:|:------------------------------:|
+|        `id`       |  integer  |      not null, primary key     |
+|      `title`      |   string  |        not null, indexed       |
+| `thumbnail_image` |    text   |            not null            |
+|    `video_url`    |    text   |            not null            |
+|   `description`   |    text   |            not null            |
+|    `creator_id`   |  integer  | not null, indexed, foreign key |
+|    `created at`   |  datetime |            not null            |
+|    `updated at`   |  datetime |            not null            |
 * index on `title`
 * `:title, uniqueness: {scope: :creator_id}` in models
 * index on `creator_id`
