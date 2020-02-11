@@ -97,7 +97,7 @@
 		}
 	},
 	ui: {
-		loading: true/false
+		modal: ["", "signup", "login"] #these are the possible combinations of what modal is showing#
 	},
 	errors: {
 		login: ["Incorrect username/password combination"]
