@@ -5,31 +5,31 @@ ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, li
 
 
 ## Goals
-* Users
-  * Allow people to register
-* Video Upload and Playback
-  * Allow registered users to upload videos
+* Users (2 days 2/10-11)
+  * Allow people to register 
+* Video Upload and Playback (2 days 2/12-13)
+  * Allow registered users to upload videos 
   * Allow anyone to watch videos
-* Likes and Dislikes for videos
+* Likes and Dislikes for videos (1 day 2/14)
   * Allow registered users to like or dislike a video
-* Comments
+* Comments (1 day 2/17)
   * Allow registered users to post comments on videos
   * Allow registered users to like or dislike a comment
-* Search
+* Search (2 days 2/18)
   * Allow searching of videos (via Title or Description)
 
 `Bonus`
-* Number of views
+* Number of views (1 day)
   * Add counter to views for every registered user view
-* Channels and Subscriptions
+* Channels and Subscriptions (2 days)
   * Allow registered users to subscribe to other users channels
-* Tags
+* Tags (2 days)
   * Allow for better search
   * Possibly categories? (Music, Gaming, Entertainment, Educational, etc.)
-* Playlists
+* Playlists (1 day)
   * Allow registered users to create playlists
-* Video Viewing Rooms
+* Video Viewing Rooms (2-3 days)
   * Allow registered users to watch videos with other users (same timestamps)
   * Chatroom
-* Mini-player
+* Mini-player (2-3 days)
   * Allows users to make search queries without stopping video
