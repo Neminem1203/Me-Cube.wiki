@@ -1,7 +1,8 @@
 # MVP
 ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, like videos, comment on videos, like comments just like YouTube.
 
-1. Heroku
+(2/10/20) - Heroku & Backend User Auth 
+
 
 ## Goals
 * Users
