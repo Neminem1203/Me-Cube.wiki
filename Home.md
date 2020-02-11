@@ -1,7 +1,7 @@
-Welcome to the ThatVideoPlatform wiki!
-This is based on the famous video platform that everyone knows about. 
+Welcome to the MeCube wiki!
+This is a personal project on creating YouTube from scratch.
 
-# [ThatVideoPlatform](#)
+# [Me-Cube](#)
 
 [Schema](schema)
 
