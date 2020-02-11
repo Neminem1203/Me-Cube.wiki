@@ -2,11 +2,12 @@
 ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, like videos, comment on videos, like comments just like YouTube.
 
 (2/10/20) - Heroku & Backend User Auth 
+(2/11/20) - Frontend User Auth (Modal)
 
 
 ## Goals
-* Users (2 days 2/10-11)
-  * Allow people to register 
+* ~Users (2 days 2/10-11)~
+  * ~Allow people to register~
 * Video Upload and Playback (2 days 2/12-13)
   * Allow registered users to upload videos 
   * Allow anyone to watch videos
