@@ -103,7 +103,7 @@
 		login: ["Incorrect username/password combination"]
 	},
 	session: { 
-		currentUserId: 1 
+		userId: 1 
 	}
 }
 ```
