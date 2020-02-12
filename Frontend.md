@@ -10,15 +10,11 @@ These `routes` will render whenever the path matches.
 
 * `/` - Home page (must be exact)
   * `VideoIndex` - Horizontal View (`Bonus:` Recommendations and Subscriptions)
-* `/register` - Signup Page
-  * `UserForm`
-* `/login` - Login Page
-  * `UserForm`
-* `/videos/new` - Create New Video
+* `/video/new` - Create New Video
   * `VideoForm`
-* `/videos/:video_id/edit` - Video Edit Page
+* `/video/:video_id/edit` - Video Edit Page
   * `VideoForm`
-* `/videos/:video_id` - Video Page
+* `/video/:video_id` - Video Page
   * `VideoShow`
     * `VideoPlayer`
     * `VideoInfo`
