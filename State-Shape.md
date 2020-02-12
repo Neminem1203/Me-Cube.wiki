@@ -99,9 +99,7 @@
 	ui: {
 		modal: ["", "signup", "login"] #these are the possible combinations of what modal is showing#
 	},
-	errors: {
-		login: ["Incorrect username/password combination"]
-	},
+	error: "Incorrect username/password combination",
 	session: { 
 		userId: 1 
 	}
