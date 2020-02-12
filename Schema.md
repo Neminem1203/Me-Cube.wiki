@@ -51,15 +51,15 @@
 ***
 
 ## `comments`
-|     column     | data type |             details            |
-|:--------------:|:---------:|:------------------------------:|
-|      `id`      |  integer  |        not null, primary       |
-|    `comment`   |    text   |            not null            |
-|  `response_to` |  integer  |     allow null, foreign key    |
-|   `video_id`   |  integer  |     allow null, foreign key    |
-| `commenter_id` |  integer  | not null, indexed, foreign key |
-|  `created_at`  |  datetime |            not null            |
-|  `updated_at`  |  datetime |            not null            |
+|     column     | data type |              details             |
+|:--------------:|:---------:|:--------------------------------:|
+|      `id`      |  integer  |         not null, primary        |
+|    `comment`   |    text   |             not null             |
+|  `response_to` |  integer  | allow null, indexed, foreign key |
+|   `video_id`   |  integer  | allow null, indexed, foreign key |
+| `commenter_id` |  integer  |  not null, indexed, foreign key  |
+|  `created_at`  |  datetime |             not null             |
+|  `updated_at`  |  datetime |             not null             |
 * index on `video_id`
 * index on `commenter_id`
 * `response_to` refers to `comments`
