@@ -1,28 +1,56 @@
 # MVP
 ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, like videos, comment on videos, like comments just like YouTube.
 
-(2/10/20) - Heroku & Backend User Auth 
+(2/10/20)
+* Heroku & Backend User Auth 
 
-(2/11/20) - Frontend User Auth (Modal)
+(2/11/20)
+* Frontend User Auth (Modal)
 
-(2/12/20) - Video Show Template (Barebones Vers.)
+(2/12/20) 
+* Video Show Template (Barebones Vers.)
 
-(2/13/20) - Styling + Debugging. 
-          - Video Show Template (Vers 2. Missing Comments Section and Recommended videos)
-          - User Signup + Login Modal Change
-(2/14/20) - Create Video Show Page
-          - AWS Upload (Profile Pictures)
-(2/15/20) - 
+(2/13/20) 
+* Styling + Debugging
+
+* Video Show Template (Vers 2. Missing Comments Section and Recommended videos)
+
+* User Signup + Login Modal Change
+
+(2/14/20)
+* Create Video Show Page
+
+* AWS Upload (Profile Pictures)
+
+(2/15/20)
+* Video Upload Page (Show Only)
+
+* Edit User Page
+
+* AWS Upload (Videos)
+(2/17/20)
+* Video Show Page (Pulling from database)
+
+(2/18/20)
+* Fixed Bug with Video Loading from Friday
+
+* Finished Video Info and Edit Video in Show Page
+
+* Like and Dislike Videos
+
+* Channel Page
+
+
 
 ## Goals
 * ~Users (2 days 2/10-11)~
   * ~Allow people to register~
   * ~Allow people to change username and profile picture~
-* Video Upload and Playback (2 days 2/12-13)
-  * Allow registered users to upload videos
+* ~Video Upload and Playback (2 days 2/12-13)~
+  * ~Allow registered users to upload videos~
   * ~Allow anyone to watch videos~
-* Likes and Dislikes for videos (1 day 2/14)
-  * Allow registered users to like or dislike a video
+* ~Likes and Dislikes for videos (1 day 2/14)~
+  * ~Allow registered users to like or dislike a video~
 * Comments (1 day 2/17)
   * Allow registered users to post comments on videos
   * Allow registered users to like or dislike a comment
