@@ -35,11 +35,14 @@ ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, li
 (2/18/20)
 * Fixed Bug with Video Loading from yesterday
 
+* Channel Page
+
+* Home Page
+
 * Finished Video Info and Edit Video in Show Page
 
 * Like and Dislike Videos
 
-* Channel Page
 
 
 
