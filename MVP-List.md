@@ -11,8 +11,6 @@ ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, li
 * Video Show Template (Barebones Vers.)
 
 (2/13/20) 
-* Styling + Debugging
-
 * Video Show Template (Vers 2. Missing Comments Section and Recommended videos)
 
 * User Signup + Login Modal Change
@@ -43,7 +41,20 @@ ThatVideoPlatform is a clone of YouTube. You can watch videos, upload videos, li
 
 * Like and Dislike Videos
 
+(2/19/20)
+* Worked on Comments backend and frontend
 
+* Randomized order of videos in frontpage and recommendation
+
+* Removed current video from recommendations
+
+* Like Dislike show signup modal when not signed in
+
+* Like and Dislike show the current users like status (hopefully fixed)
+
+* File Validation in Video Create Page
+
+* Replaced some images with svgs
 
 
 ## Goals
